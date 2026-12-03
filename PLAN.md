@@ -7,7 +7,7 @@ console exclusives. The finished site is a single project I can point to
 as an example of my data cleaning, SQL, Python and visualization work.
 
 ## Questions
-1. Do console exclusives receive higher critic ratings than multiplatform games?
+1. Do console exclusives receive higher critic ratings than multi-platform games?
    Broken down by Nintendo, PlayStation and Xbox.
 2. Which exclusive franchises have stayed on top across console generations?
    Measured by generations covered, years active and critic scores over time.
@@ -15,8 +15,8 @@ as an example of my data cleaning, SQL, Python and visualization work.
    Looking at price, genre and tags.
 4. Is the release calendar getting more crowded, and do games released in
    busy months perform differently?
-5. Live: which games have the most Steam players right now, and how does
-   that change by hour and day?
+5. Live: which games have the most Steam players right now, and how do
+   player counts trend from day to day?
 
 ## Data Sources
 | Source | Used for | Notes |
@@ -38,6 +38,9 @@ as an example of my data cleaning, SQL, Python and visualization work.
   history over time.
 - The prebuilt Steam dataset is the main source. APIs are only called where
   the dataset is missing something.
+- GitHub's scheduler ran far less often than hourly in practice (about 1-3
+  runs a day), so the live section shows the latest snapshot and day-to-day
+  trends rather than hour-of-day patterns.
 
 ## Analysis Standards
 - Findings are described as associations, not causes, unless the data

@@ -1,0 +1,42 @@
+[
+  {
+    "grp":"1. Online multiplayer",
+    "games":7263,
+    "p25":63.9,
+    "median":76.6,
+    "p75":87.1,
+    "median_reviews":154.0
+  },
+  {
+    "grp":"2. Local multiplayer only",
+    "games":3682,
+    "p25":71.2,
+    "median":83.3,
+    "p75":92.0,
+    "median_reviews":54.0
+  },
+  {
+    "grp":"3. Multiplayer (type not specified)",
+    "games":1123,
+    "p25":59.0,
+    "median":73.6,
+    "p75":85.8,
+    "median_reviews":379.0
+  },
+  {
+    "grp":"4. Single-player only",
+    "games":43212,
+    "p25":68.2,
+    "median":82.0,
+    "p75":91.7,
+    "median_reviews":52.0
+  },
+  {
+    "grp":"5. Unclear",
+    "games":286,
+    "p25":60.0,
+    "median":77.0,
+    "p75":88.4,
+    "median_reviews":42.0
+  }
+]
