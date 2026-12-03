@@ -1,6 +1,6 @@
 """Record current Steam player counts for the tracked games.
 Designed to run hourly via GitHub Actions. Appends to a history file and
-writes a 'latest' snapshot for the website."""
+writes a 'latest' snapshot and a daily trend file for the website."""
 
 import csv
 import json
@@ -15,6 +15,7 @@ TRACKED = ROOT / "data/live/tracked_games.csv"
 HISTORY = ROOT / "data/live/player_counts.csv"
 LATEST = ROOT / "data/live/latest.json"
 LATEST_SITE = ROOT / "docs/data/latest.json"
+TREND_SITE = ROOT / "docs/data/daily_trend.json"
 URL = "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/"
 
 
@@ -29,6 +30,26 @@ def get_players(appid):
             pass
         time.sleep(2)
     return None
+
+
+def write_daily_trend(top_ids):
+    """Highest snapshot per game per UTC day, for the top games, for the website."""
+    daily, names = {}, {}
+    with open(HISTORY, newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            if row["appID"] not in top_ids or not row["players"]:
+                continue
+            day = row["timestamp_utc"][:10]          # e.g. "2026-12-03"
+            key = (row["appID"], day)
+            daily[key] = max(daily.get(key, 0), int(row["players"]))
+            names[row["appID"]] = row["name"]
+
+    games = []
+    for appid in top_ids:
+        points = sorted((day, n) for (a, day), n in daily.items() if a == appid)
+        games.append({"appID": appid, "name": names.get(appid, appid),
+                      "daily": [{"date": d, "highest_snapshot": n} for d, n in points]})
+    TREND_SITE.write_text(json.dumps({"games": games}, indent=2))
 
 
 def main():
@@ -54,6 +75,7 @@ def main():
     snapshot = json.dumps({"updated_utc": timestamp, "games": ok}, indent=2)
     LATEST.write_text(snapshot)
     LATEST_SITE.write_text(snapshot)
+    write_daily_trend([r["appID"] for r in ok[:10]])
     print(f"{timestamp}: recorded {len(ok)}/{len(rows)} games")
 
 
