@@ -1,0 +1,23 @@
+[
+  {
+    "crowding_band":"1. Quieter (<90% of year avg)",
+    "games":10518,
+    "pos_pts_vs_year":-0.59,
+    "reviews_x_vs_year":1.07,
+    "reached10_pts_vs_year":2.6
+  },
+  {
+    "crowding_band":"2. Typical (90-110%)",
+    "games":28224,
+    "pos_pts_vs_year":0.0,
+    "reviews_x_vs_year":1.0,
+    "reached10_pts_vs_year":-0.2
+  },
+  {
+    "crowding_band":"3. Busier (>110%)",
+    "games":12194,
+    "pos_pts_vs_year":0.38,
+    "reviews_x_vs_year":0.93,
+    "reached10_pts_vs_year":-1.6
+  }
+]
