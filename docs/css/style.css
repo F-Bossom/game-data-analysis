@@ -1,0 +1,211 @@
+/* ---- Design tokens ---- */
+:root {
+  --bg: #000000; /* true black page */
+  --panel: #191919; /* section panels = chart surface */
+  --border: #2a2a2a;
+  --row-line: #242424;
+  --text: #efefef;
+  --muted: #9c9c9c;
+  --link: #c4b5fd;
+  --blue: #3b82f6;
+  --purple: #a855f7;
+  --pink: #ec4899;
+  --gradient: linear-gradient(90deg, var(--blue), var(--purple), var(--pink));
+  --gradient-down: linear-gradient(
+    180deg,
+    var(--blue),
+    var(--purple),
+    var(--pink)
+  );
+  --font-head: 'Chakra Petch', system-ui, sans-serif;
+  --font-body: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --width: 880px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+/* ---- Hero ---- */
+.hero {
+  max-width: var(--width);
+  margin: 0 auto;
+  padding: 5rem 1.5rem 3rem;
+}
+.hero h1 {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  line-height: 1.05;
+  margin: 0 0 1rem;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.subtitle {
+  color: var(--muted);
+  font-size: 1.15rem;
+  margin: 0 0 2rem;
+}
+.headline-findings {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+.headline-findings li {
+  padding-left: 1rem;
+  border-left: 3px solid;
+  border-image: var(--gradient-down) 1;
+  max-width: 68ch;
+}
+
+/* ---- Sticky nav ---- */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 0.9rem 1.5rem;
+  overflow-x: auto;
+  background: rgba(0, 0, 0, 0.88);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-family: var(--font-head);
+  font-weight: 600;
+  white-space: nowrap;
+}
+nav a:hover {
+  color: var(--text);
+}
+a:focus-visible {
+  outline: 2px solid var(--purple);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ---- Sections ---- */
+main {
+  max-width: var(--width);
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  display: grid;
+  gap: 2rem;
+}
+section {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2rem;
+}
+h2 {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+}
+h3 {
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 1.15rem;
+  margin: 2.25rem 0 0.5rem;
+}
+section p {
+  max-width: 68ch;
+  margin: 0 0 1rem;
+}
+section a,
+footer a {
+  color: var(--link);
+}
+.caption,
+#updated {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+canvas {
+  max-width: 100%;
+}
+
+/* ---- Tables ---- */
+#franchise-table,
+#crowding-table {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  font-variant-numeric: tabular-nums;
+}
+th {
+  text-align: left;
+  color: var(--muted);
+  font-weight: 600;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+td {
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--row-line);
+}
+tbody tr:hover {
+  background: #202020;
+}
+#live-table th:last-child,
+#live-table td:last-child {
+  text-align: right;
+}
+
+/* ---- Footer ---- */
+footer {
+  max-width: var(--width);
+  margin: 0 auto;
+  padding: 1rem 1.5rem 4rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* ---- Small screens ---- */
+@media (max-width: 600px) {
+  .hero {
+    padding-top: 3rem;
+  }
+  section {
+    padding: 1.25rem;
+  }
+  nav {
+    justify-content: flex-start;
+  }
+}
+
+/* keep franchise table cells on one line */
+#franchise-table td { white-space: nowrap; }
