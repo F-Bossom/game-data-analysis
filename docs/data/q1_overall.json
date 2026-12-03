@@ -1,0 +1,98 @@
+[
+  {
+    "group_name":"Multiplatform",
+    "games":3166,
+    "p25":67.0,
+    "median":75.0,
+    "p75":81.3,
+    "definition":"A: PC allowed, 3+ critic reviews"
+  },
+  {
+    "group_name":"Nintendo exclusive",
+    "games":562,
+    "p25":65.4,
+    "median":74.7,
+    "p75":81.3,
+    "definition":"A: PC allowed, 3+ critic reviews"
+  },
+  {
+    "group_name":"PlayStation exclusive",
+    "games":579,
+    "p25":65.0,
+    "median":73.3,
+    "p75":80.7,
+    "definition":"A: PC allowed, 3+ critic reviews"
+  },
+  {
+    "group_name":"Xbox exclusive",
+    "games":247,
+    "p25":63.3,
+    "median":73.3,
+    "p75":81.3,
+    "definition":"A: PC allowed, 3+ critic reviews"
+  },
+  {
+    "group_name":"Nintendo exclusive",
+    "games":480,
+    "p25":65.7,
+    "median":75.0,
+    "p75":82.0,
+    "definition":"B: strict, 3+ critic reviews"
+  },
+  {
+    "group_name":"Multiplatform",
+    "games":3601,
+    "p25":66.8,
+    "median":74.8,
+    "p75":81.2,
+    "definition":"B: strict, 3+ critic reviews"
+  },
+  {
+    "group_name":"PlayStation exclusive",
+    "games":368,
+    "p25":65.0,
+    "median":74.1,
+    "p75":81.1,
+    "definition":"B: strict, 3+ critic reviews"
+  },
+  {
+    "group_name":"Xbox exclusive",
+    "games":105,
+    "p25":55.0,
+    "median":68.7,
+    "p75":77.3,
+    "definition":"B: strict, 3+ critic reviews"
+  },
+  {
+    "group_name":"Nintendo exclusive",
+    "games":234,
+    "p25":70.4,
+    "median":78.0,
+    "p75":82.7,
+    "definition":"A: PC allowed, 5+ critic reviews"
+  },
+  {
+    "group_name":"Multiplatform",
+    "games":1737,
+    "p25":69.6,
+    "median":76.4,
+    "p75":82.3,
+    "definition":"A: PC allowed, 5+ critic reviews"
+  },
+  {
+    "group_name":"PlayStation exclusive",
+    "games":285,
+    "p25":67.4,
+    "median":75.6,
+    "p75":82.1,
+    "definition":"A: PC allowed, 5+ critic reviews"
+  },
+  {
+    "group_name":"Xbox exclusive",
+    "games":105,
+    "p25":64.7,
+    "median":75.6,
+    "p75":83.7,
+    "definition":"A: PC allowed, 5+ critic reviews"
+  }
+]

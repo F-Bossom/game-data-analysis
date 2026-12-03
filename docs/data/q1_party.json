@@ -1,0 +1,51 @@
+[
+  {
+    "group_name":"Nintendo exclusive (first-party)",
+    "games":270,
+    "p25":71.4,
+    "median":78.7,
+    "p75":84.9
+  },
+  {
+    "group_name":"PlayStation exclusive (first-party)",
+    "games":220,
+    "p25":69.4,
+    "median":78.3,
+    "p75":85.0
+  },
+  {
+    "group_name":"Xbox exclusive (first-party)",
+    "games":121,
+    "p25":67.0,
+    "median":75.7,
+    "p75":83.9
+  },
+  {
+    "group_name":"Multiplatform",
+    "games":3166,
+    "p25":67.0,
+    "median":75.0,
+    "p75":81.3
+  },
+  {
+    "group_name":"PlayStation exclusive (third-party)",
+    "games":359,
+    "p25":62.5,
+    "median":71.0,
+    "p75":78.3
+  },
+  {
+    "group_name":"Nintendo exclusive (third-party)",
+    "games":292,
+    "p25":61.8,
+    "median":70.2,
+    "p75":77.7
+  },
+  {
+    "group_name":"Xbox exclusive (third-party)",
+    "games":126,
+    "p25":58.4,
+    "median":69.3,
+    "p75":77.3
+  }
+]
