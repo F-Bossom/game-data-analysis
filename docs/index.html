@@ -4,44 +4,130 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>What Makes a Game Succeed? | Game Data Analysis</title>
+    <meta
+      name="description"
+      content="A data analysis of Steam and console games: exclusives, franchises, price, genre, release timing and live Steam player counts."
+    />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <h1>What Makes a Game Succeed?</h1>
-    <p>A data analysis of Steam and console games.</p>
+    <header class="hero">
+      <h1>What Makes a Game Succeed?</h1>
+      <p class="subtitle">
+        An analysis of 55,566 Steam games and 4,554 critic-rated console games.
+      </p>
+      <ul class="headline-findings">
+        <li>
+          First-party console exclusives score higher with critics than
+          multiplatform games; third-party exclusives score lower.
+        </li>
+        <li>
+          Online multiplayer games get about 3x the reviews of single-player
+          games, but lower ratings.
+        </li>
+        <li>
+          On Steam, price is linked to reach, not reception: pricier games get
+          far more reviews but aren't rated higher.
+        </li>
+        <li>
+          Releasing in a crowded month isn't linked to worse ratings, only to
+          slightly less visibility.
+        </li>
+      </ul>
+    </header>
 
-    <h2>Live: Steam players online right now</h2>
-    <p id="updated">Loading…</p>
-    <table id="live">
-      <thead>
-        <tr>
-          <th>#</th>
-          <th>Game</th>
-          <th>Steam players</th>
-        </tr>
-      </thead>
-      <tbody></tbody>
-    </table>
+    <nav>
+      <a href="#live">Live</a>
+      <a href="#exclusives">Exclusives</a>
+      <a href="#franchises">Franchises</a>
+      <a href="#steam-success">Steam success</a>
+      <a href="#release-calendar">Release calendar</a>
+      <a href="#methods">Methods</a>
+      <a href="#limitations">Limitations</a>
+    </nav>
 
-    <script>
-      fetch('data/latest.json')
-        .then((response) => response.json())
-        .then((data) => {
-          const updated = new Date(data.updated_utc);
-          document.getElementById('updated').textContent =
-            'Last updated: ' + updated.toLocaleString();
+    <main>
+      <section id="live">
+        <h2>Live: Steam players online right now</h2>
+        <p id="updated">Loading…</p>
+        <table id="live-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Game</th>
+              <th>Steam players</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <h3>Day-to-day trend</h3>
+        <canvas id="chart-trend"></canvas>
+        <p class="caption">
+          Highest of each day's snapshots (UTC). Snapshots are collected 1–3
+          times a day at varying times, so daily values partly reflect time of
+          day.
+        </p>
+      </section>
 
-          const tbody = document.querySelector('#live tbody');
-          data.games.slice(0, 10).forEach((game, i) => {
-            const row = tbody.insertRow();
-            row.insertCell().textContent = i + 1;
-            row.insertCell().textContent = game.name;
-            row.insertCell().textContent = game.players.toLocaleString();
-          });
-        })
-        .catch(() => {
-          document.getElementById('updated').textContent =
-            'Live data is unavailable right now.';
-        });
-    </script>
+      <section id="exclusives">
+        <h2>Do console exclusives get better reviews?</h2>
+        <p>Placeholder: summary of the exclusives finding.</p>
+        <canvas id="chart-exclusives"></canvas>
+      </section>
+
+      <section id="franchises">
+        <h2>Which exclusive franchises have stayed on top?</h2>
+        <p>Placeholder: summary of the franchise finding.</p>
+        <div id="franchise-table"></div>
+      </section>
+
+      <section id="steam-success">
+        <h2>What separates Steam hits from flops?</h2>
+        <p>Placeholder: summary of genre, play mode and price findings.</p>
+        <h3>By genre</h3>
+        <canvas id="chart-genre"></canvas>
+        <h3>By play mode</h3>
+        <canvas id="chart-play-mode"></canvas>
+        <h3>By price</h3>
+        <canvas id="chart-price"></canvas>
+      </section>
+
+      <section id="release-calendar">
+        <h2>Is the release calendar getting crowded?</h2>
+        <p>Placeholder: summary of the release calendar finding.</p>
+        <h3>Steam releases per year</h3>
+        <canvas id="chart-releases"></canvas>
+        <h3>How busy each month is</h3>
+        <canvas id="chart-seasonality"></canvas>
+        <h3>Does a busy month hurt?</h3>
+        <div id="crowding-table"></div>
+      </section>
+
+      <section id="methods">
+        <h2>Data and methods</h2>
+        <p>Placeholder: sources, cleaning steps, analysis standards.</p>
+      </section>
+
+      <section id="limitations">
+        <h2>Limitations</h2>
+        <p>Placeholder: what the data can't tell us.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Code and data:
+        <a href="https://github.com/F-Bossom/game-data-analysis"
+          >github.com/F-Bossom/game-data-analysis</a
+        >
+      </p>
+      <p>
+        Data: Steam Web API, Steam store API, SteamSpy, IGDB.com, Steam Games
+        Dataset by Fronkon Games.
+      </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+    <script src="js/main.js"></script>
   </body>
 </html>
