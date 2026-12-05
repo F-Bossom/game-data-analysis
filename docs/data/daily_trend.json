@@ -42,7 +42,7 @@
         },
         {
           "date": "2026-12-05",
-          "highest_snapshot": 712401
+          "highest_snapshot": 1101818
         }
       ]
     },
@@ -88,7 +88,7 @@
         },
         {
           "date": "2026-12-05",
-          "highest_snapshot": 615148
+          "highest_snapshot": 1053322
         }
       ]
     },
@@ -135,6 +135,52 @@
         {
           "date": "2026-12-05",
           "highest_snapshot": 480280
+        }
+      ]
+    },
+    {
+      "appID": "252490",
+      "name": "Rust",
+      "daily": [
+        {
+          "date": "2026-11-26",
+          "highest_snapshot": 92223
+        },
+        {
+          "date": "2026-11-27",
+          "highest_snapshot": 107655
+        },
+        {
+          "date": "2026-11-28",
+          "highest_snapshot": 107738
+        },
+        {
+          "date": "2026-11-29",
+          "highest_snapshot": 99140
+        },
+        {
+          "date": "2026-11-30",
+          "highest_snapshot": 66715
+        },
+        {
+          "date": "2026-12-01",
+          "highest_snapshot": 49536
+        },
+        {
+          "date": "2026-12-02",
+          "highest_snapshot": 45925
+        },
+        {
+          "date": "2026-12-03",
+          "highest_snapshot": 48547
+        },
+        {
+          "date": "2026-12-04",
+          "highest_snapshot": 133377
+        },
+        {
+          "date": "2026-12-05",
+          "highest_snapshot": 133889
         }
       ]
     },
@@ -226,7 +272,7 @@
         },
         {
           "date": "2026-12-05",
-          "highest_snapshot": 93978
+          "highest_snapshot": 111704
         }
       ]
     },
@@ -272,53 +318,7 @@
         },
         {
           "date": "2026-12-05",
-          "highest_snapshot": 91520
-        }
-      ]
-    },
-    {
-      "appID": "252490",
-      "name": "Rust",
-      "daily": [
-        {
-          "date": "2026-11-26",
-          "highest_snapshot": 92223
-        },
-        {
-          "date": "2026-11-27",
-          "highest_snapshot": 107655
-        },
-        {
-          "date": "2026-11-28",
-          "highest_snapshot": 107738
-        },
-        {
-          "date": "2026-11-29",
-          "highest_snapshot": 99140
-        },
-        {
-          "date": "2026-11-30",
-          "highest_snapshot": 66715
-        },
-        {
-          "date": "2026-12-01",
-          "highest_snapshot": 49536
-        },
-        {
-          "date": "2026-12-02",
-          "highest_snapshot": 45925
-        },
-        {
-          "date": "2026-12-03",
-          "highest_snapshot": 48547
-        },
-        {
-          "date": "2026-12-04",
-          "highest_snapshot": 133377
-        },
-        {
-          "date": "2026-12-05",
-          "highest_snapshot": 82765
+          "highest_snapshot": 93846
         }
       ]
     },
@@ -364,7 +364,7 @@
         },
         {
           "date": "2026-12-05",
-          "highest_snapshot": 80876
+          "highest_snapshot": 93133
         }
       ]
     },
@@ -410,7 +410,7 @@
         },
         {
           "date": "2026-12-05",
-          "highest_snapshot": 64121
+          "highest_snapshot": 87426
         }
       ]
     },
@@ -456,7 +456,7 @@
         },
         {
           "date": "2026-12-05",
-          "highest_snapshot": 62677
+          "highest_snapshot": 85120
         }
       ]
     }
