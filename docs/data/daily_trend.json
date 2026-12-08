@@ -51,6 +51,10 @@
         {
           "date": "2026-12-07",
           "highest_snapshot": 1069335
+        },
+        {
+          "date": "2026-12-08",
+          "highest_snapshot": 450487
         }
       ]
     },
@@ -105,6 +109,10 @@
         {
           "date": "2026-12-07",
           "highest_snapshot": 953545
+        },
+        {
+          "date": "2026-12-08",
+          "highest_snapshot": 433836
         }
       ]
     },
@@ -159,114 +167,10 @@
         {
           "date": "2026-12-07",
           "highest_snapshot": 666736
-        }
-      ]
-    },
-    {
-      "appID": "1172470",
-      "name": "Apex Legends\u2122",
-      "daily": [
-        {
-          "date": "2026-11-26",
-          "highest_snapshot": 89157
         },
         {
-          "date": "2026-11-27",
-          "highest_snapshot": 100149
-        },
-        {
-          "date": "2026-11-28",
-          "highest_snapshot": 159935
-        },
-        {
-          "date": "2026-11-29",
-          "highest_snapshot": 166642
-        },
-        {
-          "date": "2026-11-30",
-          "highest_snapshot": 83265
-        },
-        {
-          "date": "2026-12-01",
-          "highest_snapshot": 98675
-        },
-        {
-          "date": "2026-12-02",
-          "highest_snapshot": 87262
-        },
-        {
-          "date": "2026-12-03",
-          "highest_snapshot": 105957
-        },
-        {
-          "date": "2026-12-04",
-          "highest_snapshot": 126159
-        },
-        {
-          "date": "2026-12-05",
-          "highest_snapshot": 140466
-        },
-        {
-          "date": "2026-12-06",
-          "highest_snapshot": 219099
-        },
-        {
-          "date": "2026-12-07",
-          "highest_snapshot": 174185
-        }
-      ]
-    },
-    {
-      "appID": "252490",
-      "name": "Rust",
-      "daily": [
-        {
-          "date": "2026-11-26",
-          "highest_snapshot": 92223
-        },
-        {
-          "date": "2026-11-27",
-          "highest_snapshot": 107655
-        },
-        {
-          "date": "2026-11-28",
-          "highest_snapshot": 107738
-        },
-        {
-          "date": "2026-11-29",
-          "highest_snapshot": 99140
-        },
-        {
-          "date": "2026-11-30",
-          "highest_snapshot": 66715
-        },
-        {
-          "date": "2026-12-01",
-          "highest_snapshot": 49536
-        },
-        {
-          "date": "2026-12-02",
-          "highest_snapshot": 45925
-        },
-        {
-          "date": "2026-12-03",
-          "highest_snapshot": 48547
-        },
-        {
-          "date": "2026-12-04",
-          "highest_snapshot": 133377
-        },
-        {
-          "date": "2026-12-05",
-          "highest_snapshot": 133889
-        },
-        {
-          "date": "2026-12-06",
-          "highest_snapshot": 123525
-        },
-        {
-          "date": "2026-12-07",
-          "highest_snapshot": 105992
+          "date": "2026-12-08",
+          "highest_snapshot": 195115
         }
       ]
     },
@@ -321,60 +225,10 @@
         {
           "date": "2026-12-07",
           "highest_snapshot": 100728
-        }
-      ]
-    },
-    {
-      "appID": "431960",
-      "name": "Wallpaper Engine",
-      "daily": [
-        {
-          "date": "2026-11-26",
-          "highest_snapshot": 73316
         },
         {
-          "date": "2026-11-27",
-          "highest_snapshot": 91808
-        },
-        {
-          "date": "2026-11-28",
-          "highest_snapshot": 109721
-        },
-        {
-          "date": "2026-11-29",
-          "highest_snapshot": 96726
-        },
-        {
-          "date": "2026-11-30",
-          "highest_snapshot": 72986
-        },
-        {
-          "date": "2026-12-01",
-          "highest_snapshot": 87034
-        },
-        {
-          "date": "2026-12-02",
-          "highest_snapshot": 77477
-        },
-        {
-          "date": "2026-12-03",
-          "highest_snapshot": 90883
-        },
-        {
-          "date": "2026-12-04",
-          "highest_snapshot": 90144
-        },
-        {
-          "date": "2026-12-05",
-          "highest_snapshot": 93846
-        },
-        {
-          "date": "2026-12-06",
-          "highest_snapshot": 111760
-        },
-        {
-          "date": "2026-12-07",
-          "highest_snapshot": 98706
+          "date": "2026-12-08",
+          "highest_snapshot": 89905
         }
       ]
     },
@@ -429,114 +283,300 @@
         {
           "date": "2026-12-07",
           "highest_snapshot": 82495
+        },
+        {
+          "date": "2026-12-08",
+          "highest_snapshot": 70223
         }
       ]
     },
     {
-      "appID": "1174180",
-      "name": "Red Dead Redemption 2",
+      "appID": "431960",
+      "name": "Wallpaper Engine",
       "daily": [
         {
           "date": "2026-11-26",
-          "highest_snapshot": 63914
+          "highest_snapshot": 73316
         },
         {
           "date": "2026-11-27",
-          "highest_snapshot": 69256
+          "highest_snapshot": 91808
         },
         {
           "date": "2026-11-28",
-          "highest_snapshot": 80490
+          "highest_snapshot": 109721
         },
         {
           "date": "2026-11-29",
-          "highest_snapshot": 90027
+          "highest_snapshot": 96726
         },
         {
           "date": "2026-11-30",
-          "highest_snapshot": 62621
+          "highest_snapshot": 72986
         },
         {
           "date": "2026-12-01",
-          "highest_snapshot": 53648
+          "highest_snapshot": 87034
         },
         {
           "date": "2026-12-02",
-          "highest_snapshot": 46825
+          "highest_snapshot": 77477
         },
         {
           "date": "2026-12-03",
-          "highest_snapshot": 55469
+          "highest_snapshot": 90883
         },
         {
           "date": "2026-12-04",
-          "highest_snapshot": 74241
+          "highest_snapshot": 90144
         },
         {
           "date": "2026-12-05",
-          "highest_snapshot": 85120
+          "highest_snapshot": 93846
         },
         {
           "date": "2026-12-06",
-          "highest_snapshot": 96311
+          "highest_snapshot": 111760
         },
         {
           "date": "2026-12-07",
-          "highest_snapshot": 78402
+          "highest_snapshot": 98706
+        },
+        {
+          "date": "2026-12-08",
+          "highest_snapshot": 65760
         }
       ]
     },
     {
-      "appID": "271590",
-      "name": "Grand Theft Auto V Legacy",
+      "appID": "1172470",
+      "name": "Apex Legends\u2122",
       "daily": [
         {
           "date": "2026-11-26",
-          "highest_snapshot": 76810
+          "highest_snapshot": 89157
         },
         {
           "date": "2026-11-27",
-          "highest_snapshot": 76814
+          "highest_snapshot": 100149
         },
         {
           "date": "2026-11-28",
-          "highest_snapshot": 76947
+          "highest_snapshot": 159935
         },
         {
           "date": "2026-11-29",
-          "highest_snapshot": 80165
+          "highest_snapshot": 166642
         },
         {
           "date": "2026-11-30",
-          "highest_snapshot": 48710
+          "highest_snapshot": 83265
         },
         {
           "date": "2026-12-01",
-          "highest_snapshot": 59799
+          "highest_snapshot": 98675
         },
         {
           "date": "2026-12-02",
-          "highest_snapshot": 49669
+          "highest_snapshot": 87262
         },
         {
           "date": "2026-12-03",
-          "highest_snapshot": 61262
+          "highest_snapshot": 105957
         },
         {
           "date": "2026-12-04",
-          "highest_snapshot": 81993
+          "highest_snapshot": 126159
         },
         {
           "date": "2026-12-05",
-          "highest_snapshot": 84422
+          "highest_snapshot": 140466
         },
         {
           "date": "2026-12-06",
-          "highest_snapshot": 91011
+          "highest_snapshot": 219099
         },
         {
           "date": "2026-12-07",
-          "highest_snapshot": 77628
+          "highest_snapshot": 174185
+        },
+        {
+          "date": "2026-12-08",
+          "highest_snapshot": 64608
+        }
+      ]
+    },
+    {
+      "appID": "359550",
+      "name": "Tom Clancy's Rainbow Six\u00ae Siege X",
+      "daily": [
+        {
+          "date": "2026-11-26",
+          "highest_snapshot": 55649
+        },
+        {
+          "date": "2026-11-27",
+          "highest_snapshot": 63443
+        },
+        {
+          "date": "2026-11-28",
+          "highest_snapshot": 65018
+        },
+        {
+          "date": "2026-11-29",
+          "highest_snapshot": 61107
+        },
+        {
+          "date": "2026-11-30",
+          "highest_snapshot": 63258
+        },
+        {
+          "date": "2026-12-01",
+          "highest_snapshot": 24848
+        },
+        {
+          "date": "2026-12-02",
+          "highest_snapshot": 33976
+        },
+        {
+          "date": "2026-12-03",
+          "highest_snapshot": 34135
+        },
+        {
+          "date": "2026-12-04",
+          "highest_snapshot": 76209
+        },
+        {
+          "date": "2026-12-05",
+          "highest_snapshot": 84542
+        },
+        {
+          "date": "2026-12-06",
+          "highest_snapshot": 91162
+        },
+        {
+          "date": "2026-12-07",
+          "highest_snapshot": 73687
+        },
+        {
+          "date": "2026-12-08",
+          "highest_snapshot": 63157
+        }
+      ]
+    },
+    {
+      "appID": "252490",
+      "name": "Rust",
+      "daily": [
+        {
+          "date": "2026-11-26",
+          "highest_snapshot": 92223
+        },
+        {
+          "date": "2026-11-27",
+          "highest_snapshot": 107655
+        },
+        {
+          "date": "2026-11-28",
+          "highest_snapshot": 107738
+        },
+        {
+          "date": "2026-11-29",
+          "highest_snapshot": 99140
+        },
+        {
+          "date": "2026-11-30",
+          "highest_snapshot": 66715
+        },
+        {
+          "date": "2026-12-01",
+          "highest_snapshot": 49536
+        },
+        {
+          "date": "2026-12-02",
+          "highest_snapshot": 45925
+        },
+        {
+          "date": "2026-12-03",
+          "highest_snapshot": 48547
+        },
+        {
+          "date": "2026-12-04",
+          "highest_snapshot": 133377
+        },
+        {
+          "date": "2026-12-05",
+          "highest_snapshot": 133889
+        },
+        {
+          "date": "2026-12-06",
+          "highest_snapshot": 123525
+        },
+        {
+          "date": "2026-12-07",
+          "highest_snapshot": 105992
+        },
+        {
+          "date": "2026-12-08",
+          "highest_snapshot": 58771
+        }
+      ]
+    },
+    {
+      "appID": "2767030",
+      "name": "Marvel Rivals",
+      "daily": [
+        {
+          "date": "2026-11-26",
+          "highest_snapshot": 57957
+        },
+        {
+          "date": "2026-11-27",
+          "highest_snapshot": 61637
+        },
+        {
+          "date": "2026-11-28",
+          "highest_snapshot": 66463
+        },
+        {
+          "date": "2026-11-29",
+          "highest_snapshot": 62824
+        },
+        {
+          "date": "2026-11-30",
+          "highest_snapshot": 63803
+        },
+        {
+          "date": "2026-12-01",
+          "highest_snapshot": 23354
+        },
+        {
+          "date": "2026-12-02",
+          "highest_snapshot": 25033
+        },
+        {
+          "date": "2026-12-03",
+          "highest_snapshot": 23982
+        },
+        {
+          "date": "2026-12-04",
+          "highest_snapshot": 55516
+        },
+        {
+          "date": "2026-12-05",
+          "highest_snapshot": 69057
+        },
+        {
+          "date": "2026-12-06",
+          "highest_snapshot": 72607
+        },
+        {
+          "date": "2026-12-07",
+          "highest_snapshot": 66199
+        },
+        {
+          "date": "2026-12-08",
+          "highest_snapshot": 58145
         }
       ]
     }
