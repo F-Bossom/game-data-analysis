@@ -189,100 +189,6 @@
       ]
     },
     {
-      "appID": "578080",
-      "name": "PUBG: BATTLEGROUNDS",
-      "daily": [
-        {
-          "date": "2026-11-26",
-          "highest_snapshot": 302962
-        },
-        {
-          "date": "2026-11-27",
-          "highest_snapshot": 348021
-        },
-        {
-          "date": "2026-11-28",
-          "highest_snapshot": 506343
-        },
-        {
-          "date": "2026-11-29",
-          "highest_snapshot": 486403
-        },
-        {
-          "date": "2026-11-30",
-          "highest_snapshot": 294807
-        },
-        {
-          "date": "2026-12-01",
-          "highest_snapshot": 349253
-        },
-        {
-          "date": "2026-12-02",
-          "highest_snapshot": 333430
-        },
-        {
-          "date": "2026-12-03",
-          "highest_snapshot": 490162
-        },
-        {
-          "date": "2026-12-04",
-          "highest_snapshot": 461599
-        },
-        {
-          "date": "2026-12-05",
-          "highest_snapshot": 480280
-        },
-        {
-          "date": "2026-12-06",
-          "highest_snapshot": 823150
-        },
-        {
-          "date": "2026-12-07",
-          "highest_snapshot": 666736
-        },
-        {
-          "date": "2026-12-08",
-          "highest_snapshot": 386926
-        },
-        {
-          "date": "2026-12-09",
-          "highest_snapshot": 475622
-        },
-        {
-          "date": "2026-12-10",
-          "highest_snapshot": 328540
-        },
-        {
-          "date": "2026-12-11",
-          "highest_snapshot": 801779
-        },
-        {
-          "date": "2026-12-12",
-          "highest_snapshot": 511497
-        },
-        {
-          "date": "2026-12-13",
-          "highest_snapshot": 871989
-        },
-        {
-          "date": "2026-12-14",
-          "highest_snapshot": 235682
-        },
-        {
-          "date": "2026-12-15",
-          "highest_snapshot": 397197
-        },
-        {
-          "date": "2026-12-16",
-          "highest_snapshot": 358442
-        },
-        {
-          "date": "2026-12-17",
-          "highest_snapshot": 810089
-        }
-      ]
-    },
-    {
       "appID": "440",
       "name": "Team Fortress 2",
       "daily": [
@@ -373,6 +279,100 @@
         {
           "date": "2026-12-17",
           "highest_snapshot": 110753
+        }
+      ]
+    },
+    {
+      "appID": "578080",
+      "name": "PUBG: BATTLEGROUNDS",
+      "daily": [
+        {
+          "date": "2026-11-26",
+          "highest_snapshot": 302962
+        },
+        {
+          "date": "2026-11-27",
+          "highest_snapshot": 348021
+        },
+        {
+          "date": "2026-11-28",
+          "highest_snapshot": 506343
+        },
+        {
+          "date": "2026-11-29",
+          "highest_snapshot": 486403
+        },
+        {
+          "date": "2026-11-30",
+          "highest_snapshot": 294807
+        },
+        {
+          "date": "2026-12-01",
+          "highest_snapshot": 349253
+        },
+        {
+          "date": "2026-12-02",
+          "highest_snapshot": 333430
+        },
+        {
+          "date": "2026-12-03",
+          "highest_snapshot": 490162
+        },
+        {
+          "date": "2026-12-04",
+          "highest_snapshot": 461599
+        },
+        {
+          "date": "2026-12-05",
+          "highest_snapshot": 480280
+        },
+        {
+          "date": "2026-12-06",
+          "highest_snapshot": 823150
+        },
+        {
+          "date": "2026-12-07",
+          "highest_snapshot": 666736
+        },
+        {
+          "date": "2026-12-08",
+          "highest_snapshot": 386926
+        },
+        {
+          "date": "2026-12-09",
+          "highest_snapshot": 475622
+        },
+        {
+          "date": "2026-12-10",
+          "highest_snapshot": 328540
+        },
+        {
+          "date": "2026-12-11",
+          "highest_snapshot": 801779
+        },
+        {
+          "date": "2026-12-12",
+          "highest_snapshot": 511497
+        },
+        {
+          "date": "2026-12-13",
+          "highest_snapshot": 871989
+        },
+        {
+          "date": "2026-12-14",
+          "highest_snapshot": 235682
+        },
+        {
+          "date": "2026-12-15",
+          "highest_snapshot": 397197
+        },
+        {
+          "date": "2026-12-16",
+          "highest_snapshot": 358442
+        },
+        {
+          "date": "2026-12-17",
+          "highest_snapshot": 810089
         }
       ]
     },
@@ -471,100 +471,6 @@
       ]
     },
     {
-      "appID": "236390",
-      "name": "War Thunder",
-      "daily": [
-        {
-          "date": "2026-11-26",
-          "highest_snapshot": 62355
-        },
-        {
-          "date": "2026-11-27",
-          "highest_snapshot": 63503
-        },
-        {
-          "date": "2026-11-28",
-          "highest_snapshot": 73359
-        },
-        {
-          "date": "2026-11-29",
-          "highest_snapshot": 68128
-        },
-        {
-          "date": "2026-11-30",
-          "highest_snapshot": 42365
-        },
-        {
-          "date": "2026-12-01",
-          "highest_snapshot": 42487
-        },
-        {
-          "date": "2026-12-02",
-          "highest_snapshot": 34355
-        },
-        {
-          "date": "2026-12-03",
-          "highest_snapshot": 48761
-        },
-        {
-          "date": "2026-12-04",
-          "highest_snapshot": 75083
-        },
-        {
-          "date": "2026-12-05",
-          "highest_snapshot": 75603
-        },
-        {
-          "date": "2026-12-06",
-          "highest_snapshot": 91939
-        },
-        {
-          "date": "2026-12-07",
-          "highest_snapshot": 72046
-        },
-        {
-          "date": "2026-12-08",
-          "highest_snapshot": 68068
-        },
-        {
-          "date": "2026-12-09",
-          "highest_snapshot": 65644
-        },
-        {
-          "date": "2026-12-10",
-          "highest_snapshot": 31901
-        },
-        {
-          "date": "2026-12-11",
-          "highest_snapshot": 79527
-        },
-        {
-          "date": "2026-12-12",
-          "highest_snapshot": 51149
-        },
-        {
-          "date": "2026-12-13",
-          "highest_snapshot": 85695
-        },
-        {
-          "date": "2026-12-14",
-          "highest_snapshot": 37411
-        },
-        {
-          "date": "2026-12-15",
-          "highest_snapshot": 60769
-        },
-        {
-          "date": "2026-12-16",
-          "highest_snapshot": 74128
-        },
-        {
-          "date": "2026-12-17",
-          "highest_snapshot": 96416
-        }
-      ]
-    },
-    {
       "appID": "359550",
       "name": "Tom Clancy's Rainbow Six\u00ae Siege X",
       "daily": [
@@ -655,6 +561,100 @@
         {
           "date": "2026-12-17",
           "highest_snapshot": 74024
+        }
+      ]
+    },
+    {
+      "appID": "2767030",
+      "name": "Marvel Rivals",
+      "daily": [
+        {
+          "date": "2026-11-26",
+          "highest_snapshot": 57957
+        },
+        {
+          "date": "2026-11-27",
+          "highest_snapshot": 61637
+        },
+        {
+          "date": "2026-11-28",
+          "highest_snapshot": 66463
+        },
+        {
+          "date": "2026-11-29",
+          "highest_snapshot": 62824
+        },
+        {
+          "date": "2026-11-30",
+          "highest_snapshot": 63803
+        },
+        {
+          "date": "2026-12-01",
+          "highest_snapshot": 23354
+        },
+        {
+          "date": "2026-12-02",
+          "highest_snapshot": 25033
+        },
+        {
+          "date": "2026-12-03",
+          "highest_snapshot": 23982
+        },
+        {
+          "date": "2026-12-04",
+          "highest_snapshot": 55516
+        },
+        {
+          "date": "2026-12-05",
+          "highest_snapshot": 69057
+        },
+        {
+          "date": "2026-12-06",
+          "highest_snapshot": 72607
+        },
+        {
+          "date": "2026-12-07",
+          "highest_snapshot": 66199
+        },
+        {
+          "date": "2026-12-08",
+          "highest_snapshot": 58145
+        },
+        {
+          "date": "2026-12-09",
+          "highest_snapshot": 66685
+        },
+        {
+          "date": "2026-12-10",
+          "highest_snapshot": 39520
+        },
+        {
+          "date": "2026-12-11",
+          "highest_snapshot": 55342
+        },
+        {
+          "date": "2026-12-12",
+          "highest_snapshot": 55572
+        },
+        {
+          "date": "2026-12-13",
+          "highest_snapshot": 76171
+        },
+        {
+          "date": "2026-12-14",
+          "highest_snapshot": 63699
+        },
+        {
+          "date": "2026-12-15",
+          "highest_snapshot": 42466
+        },
+        {
+          "date": "2026-12-16",
+          "highest_snapshot": 48060
+        },
+        {
+          "date": "2026-12-17",
+          "highest_snapshot": 61764
         }
       ]
     },
@@ -847,96 +847,96 @@
       ]
     },
     {
-      "appID": "1172470",
-      "name": "Apex Legends\u2122",
+      "appID": "431960",
+      "name": "Wallpaper Engine",
       "daily": [
         {
           "date": "2026-11-26",
-          "highest_snapshot": 89157
+          "highest_snapshot": 73316
         },
         {
           "date": "2026-11-27",
-          "highest_snapshot": 100149
+          "highest_snapshot": 91808
         },
         {
           "date": "2026-11-28",
-          "highest_snapshot": 159935
+          "highest_snapshot": 109721
         },
         {
           "date": "2026-11-29",
-          "highest_snapshot": 166642
+          "highest_snapshot": 96726
         },
         {
           "date": "2026-11-30",
-          "highest_snapshot": 83265
+          "highest_snapshot": 72986
         },
         {
           "date": "2026-12-01",
-          "highest_snapshot": 98675
+          "highest_snapshot": 87034
         },
         {
           "date": "2026-12-02",
-          "highest_snapshot": 87262
+          "highest_snapshot": 77477
         },
         {
           "date": "2026-12-03",
-          "highest_snapshot": 105957
+          "highest_snapshot": 90883
         },
         {
           "date": "2026-12-04",
-          "highest_snapshot": 126159
+          "highest_snapshot": 90144
         },
         {
           "date": "2026-12-05",
-          "highest_snapshot": 140466
+          "highest_snapshot": 93846
         },
         {
           "date": "2026-12-06",
-          "highest_snapshot": 219099
+          "highest_snapshot": 111760
         },
         {
           "date": "2026-12-07",
-          "highest_snapshot": 174185
+          "highest_snapshot": 98706
         },
         {
           "date": "2026-12-08",
-          "highest_snapshot": 102205
+          "highest_snapshot": 78532
         },
         {
           "date": "2026-12-09",
-          "highest_snapshot": 109600
+          "highest_snapshot": 80639
         },
         {
           "date": "2026-12-10",
-          "highest_snapshot": 75500
+          "highest_snapshot": 67082
         },
         {
           "date": "2026-12-11",
-          "highest_snapshot": 202502
+          "highest_snapshot": 109644
         },
         {
           "date": "2026-12-12",
-          "highest_snapshot": 134264
+          "highest_snapshot": 89467
         },
         {
           "date": "2026-12-13",
-          "highest_snapshot": 211709
+          "highest_snapshot": 114702
         },
         {
           "date": "2026-12-14",
-          "highest_snapshot": 62464
+          "highest_snapshot": 66893
         },
         {
           "date": "2026-12-15",
-          "highest_snapshot": 92163
+          "highest_snapshot": 75933
         },
         {
           "date": "2026-12-16",
-          "highest_snapshot": 77452
+          "highest_snapshot": 73303
         },
         {
           "date": "2026-12-17",
-          "highest_snapshot": 187321
+          "highest_snapshot": 106023
         }
       ]
     }
