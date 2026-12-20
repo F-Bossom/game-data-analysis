@@ -102,7 +102,7 @@
         },
         {
           "date": "2026-12-20",
-          "highest_snapshot": 883849
+          "highest_snapshot": 1155586
         }
       ]
     },
@@ -208,7 +208,7 @@
         },
         {
           "date": "2026-12-20",
-          "highest_snapshot": 653651
+          "highest_snapshot": 848787
         }
       ]
     },
@@ -314,7 +314,7 @@
         },
         {
           "date": "2026-12-20",
-          "highest_snapshot": 482403
+          "highest_snapshot": 485702
         }
       ]
     },
@@ -420,7 +420,113 @@
         },
         {
           "date": "2026-12-20",
-          "highest_snapshot": 112541
+          "highest_snapshot": 127206
+        }
+      ]
+    },
+    {
+      "appID": "252490",
+      "name": "Rust",
+      "daily": [
+        {
+          "date": "2026-11-26",
+          "highest_snapshot": 92223
+        },
+        {
+          "date": "2026-11-27",
+          "highest_snapshot": 107655
+        },
+        {
+          "date": "2026-11-28",
+          "highest_snapshot": 107738
+        },
+        {
+          "date": "2026-11-29",
+          "highest_snapshot": 99140
+        },
+        {
+          "date": "2026-11-30",
+          "highest_snapshot": 66715
+        },
+        {
+          "date": "2026-12-01",
+          "highest_snapshot": 49536
+        },
+        {
+          "date": "2026-12-02",
+          "highest_snapshot": 45925
+        },
+        {
+          "date": "2026-12-03",
+          "highest_snapshot": 48547
+        },
+        {
+          "date": "2026-12-04",
+          "highest_snapshot": 133377
+        },
+        {
+          "date": "2026-12-05",
+          "highest_snapshot": 133889
+        },
+        {
+          "date": "2026-12-06",
+          "highest_snapshot": 123525
+        },
+        {
+          "date": "2026-12-07",
+          "highest_snapshot": 105992
+        },
+        {
+          "date": "2026-12-08",
+          "highest_snapshot": 105229
+        },
+        {
+          "date": "2026-12-09",
+          "highest_snapshot": 100934
+        },
+        {
+          "date": "2026-12-10",
+          "highest_snapshot": 52313
+        },
+        {
+          "date": "2026-12-11",
+          "highest_snapshot": 110689
+        },
+        {
+          "date": "2026-12-12",
+          "highest_snapshot": 78741
+        },
+        {
+          "date": "2026-12-13",
+          "highest_snapshot": 117447
+        },
+        {
+          "date": "2026-12-14",
+          "highest_snapshot": 76269
+        },
+        {
+          "date": "2026-12-15",
+          "highest_snapshot": 101714
+        },
+        {
+          "date": "2026-12-16",
+          "highest_snapshot": 93578
+        },
+        {
+          "date": "2026-12-17",
+          "highest_snapshot": 90426
+        },
+        {
+          "date": "2026-12-18",
+          "highest_snapshot": 127989
+        },
+        {
+          "date": "2026-12-19",
+          "highest_snapshot": 134514
+        },
+        {
+          "date": "2026-12-20",
+          "highest_snapshot": 125714
         }
       ]
     },
@@ -526,7 +632,113 @@
         },
         {
           "date": "2026-12-20",
-          "highest_snapshot": 111153
+          "highest_snapshot": 113743
+        }
+      ]
+    },
+    {
+      "appID": "236390",
+      "name": "War Thunder",
+      "daily": [
+        {
+          "date": "2026-11-26",
+          "highest_snapshot": 62355
+        },
+        {
+          "date": "2026-11-27",
+          "highest_snapshot": 63503
+        },
+        {
+          "date": "2026-11-28",
+          "highest_snapshot": 73359
+        },
+        {
+          "date": "2026-11-29",
+          "highest_snapshot": 68128
+        },
+        {
+          "date": "2026-11-30",
+          "highest_snapshot": 42365
+        },
+        {
+          "date": "2026-12-01",
+          "highest_snapshot": 42487
+        },
+        {
+          "date": "2026-12-02",
+          "highest_snapshot": 34355
+        },
+        {
+          "date": "2026-12-03",
+          "highest_snapshot": 48761
+        },
+        {
+          "date": "2026-12-04",
+          "highest_snapshot": 75083
+        },
+        {
+          "date": "2026-12-05",
+          "highest_snapshot": 75603
+        },
+        {
+          "date": "2026-12-06",
+          "highest_snapshot": 91939
+        },
+        {
+          "date": "2026-12-07",
+          "highest_snapshot": 72046
+        },
+        {
+          "date": "2026-12-08",
+          "highest_snapshot": 68068
+        },
+        {
+          "date": "2026-12-09",
+          "highest_snapshot": 65644
+        },
+        {
+          "date": "2026-12-10",
+          "highest_snapshot": 31901
+        },
+        {
+          "date": "2026-12-11",
+          "highest_snapshot": 79527
+        },
+        {
+          "date": "2026-12-12",
+          "highest_snapshot": 51149
+        },
+        {
+          "date": "2026-12-13",
+          "highest_snapshot": 85695
+        },
+        {
+          "date": "2026-12-14",
+          "highest_snapshot": 37411
+        },
+        {
+          "date": "2026-12-15",
+          "highest_snapshot": 60769
+        },
+        {
+          "date": "2026-12-16",
+          "highest_snapshot": 74128
+        },
+        {
+          "date": "2026-12-17",
+          "highest_snapshot": 96416
+        },
+        {
+          "date": "2026-12-18",
+          "highest_snapshot": 96201
+        },
+        {
+          "date": "2026-12-19",
+          "highest_snapshot": 112314
+        },
+        {
+          "date": "2026-12-20",
+          "highest_snapshot": 107259
         }
       ]
     },
@@ -637,214 +849,108 @@
       ]
     },
     {
-      "appID": "252490",
-      "name": "Rust",
+      "appID": "1938090",
+      "name": "Call of Duty\u00ae",
       "daily": [
         {
           "date": "2026-11-26",
-          "highest_snapshot": 92223
+          "highest_snapshot": 89019
         },
         {
           "date": "2026-11-27",
-          "highest_snapshot": 107655
+          "highest_snapshot": 94001
         },
         {
           "date": "2026-11-28",
-          "highest_snapshot": 107738
+          "highest_snapshot": 100457
         },
         {
           "date": "2026-11-29",
-          "highest_snapshot": 99140
+          "highest_snapshot": 100051
         },
         {
           "date": "2026-11-30",
-          "highest_snapshot": 66715
+          "highest_snapshot": 88836
         },
         {
           "date": "2026-12-01",
-          "highest_snapshot": 49536
+          "highest_snapshot": 53488
         },
         {
           "date": "2026-12-02",
-          "highest_snapshot": 45925
+          "highest_snapshot": 46994
         },
         {
           "date": "2026-12-03",
-          "highest_snapshot": 48547
+          "highest_snapshot": 65461
         },
         {
           "date": "2026-12-04",
-          "highest_snapshot": 133377
+          "highest_snapshot": 83495
         },
         {
           "date": "2026-12-05",
-          "highest_snapshot": 133889
+          "highest_snapshot": 93133
         },
         {
           "date": "2026-12-06",
-          "highest_snapshot": 123525
+          "highest_snapshot": 100492
         },
         {
           "date": "2026-12-07",
-          "highest_snapshot": 105992
+          "highest_snapshot": 82495
         },
         {
           "date": "2026-12-08",
-          "highest_snapshot": 105229
+          "highest_snapshot": 72211
         },
         {
           "date": "2026-12-09",
-          "highest_snapshot": 100934
+          "highest_snapshot": 73072
         },
         {
           "date": "2026-12-10",
-          "highest_snapshot": 52313
+          "highest_snapshot": 47949
         },
         {
           "date": "2026-12-11",
-          "highest_snapshot": 110689
+          "highest_snapshot": 78832
         },
         {
           "date": "2026-12-12",
-          "highest_snapshot": 78741
+          "highest_snapshot": 66410
         },
         {
           "date": "2026-12-13",
-          "highest_snapshot": 117447
+          "highest_snapshot": 86892
         },
         {
           "date": "2026-12-14",
-          "highest_snapshot": 76269
+          "highest_snapshot": 61632
         },
         {
           "date": "2026-12-15",
-          "highest_snapshot": 101714
+          "highest_snapshot": 60539
         },
         {
           "date": "2026-12-16",
-          "highest_snapshot": 93578
+          "highest_snapshot": 61475
         },
         {
           "date": "2026-12-17",
-          "highest_snapshot": 90426
+          "highest_snapshot": 66387
         },
         {
           "date": "2026-12-18",
-          "highest_snapshot": 127989
+          "highest_snapshot": 72326
         },
         {
           "date": "2026-12-19",
-          "highest_snapshot": 134514
+          "highest_snapshot": 83218
         },
         {
           "date": "2026-12-20",
-          "highest_snapshot": 99397
-        }
-      ]
-    },
-    {
-      "appID": "236390",
-      "name": "War Thunder",
-      "daily": [
-        {
-          "date": "2026-11-26",
-          "highest_snapshot": 62355
-        },
-        {
-          "date": "2026-11-27",
-          "highest_snapshot": 63503
-        },
-        {
-          "date": "2026-11-28",
-          "highest_snapshot": 73359
-        },
-        {
-          "date": "2026-11-29",
-          "highest_snapshot": 68128
-        },
-        {
-          "date": "2026-11-30",
-          "highest_snapshot": 42365
-        },
-        {
-          "date": "2026-12-01",
-          "highest_snapshot": 42487
-        },
-        {
-          "date": "2026-12-02",
-          "highest_snapshot": 34355
-        },
-        {
-          "date": "2026-12-03",
-          "highest_snapshot": 48761
-        },
-        {
-          "date": "2026-12-04",
-          "highest_snapshot": 75083
-        },
-        {
-          "date": "2026-12-05",
-          "highest_snapshot": 75603
-        },
-        {
-          "date": "2026-12-06",
-          "highest_snapshot": 91939
-        },
-        {
-          "date": "2026-12-07",
-          "highest_snapshot": 72046
-        },
-        {
-          "date": "2026-12-08",
-          "highest_snapshot": 68068
-        },
-        {
-          "date": "2026-12-09",
-          "highest_snapshot": 65644
-        },
-        {
-          "date": "2026-12-10",
-          "highest_snapshot": 31901
-        },
-        {
-          "date": "2026-12-11",
-          "highest_snapshot": 79527
-        },
-        {
-          "date": "2026-12-12",
-          "highest_snapshot": 51149
-        },
-        {
-          "date": "2026-12-13",
-          "highest_snapshot": 85695
-        },
-        {
-          "date": "2026-12-14",
-          "highest_snapshot": 37411
-        },
-        {
-          "date": "2026-12-15",
-          "highest_snapshot": 60769
-        },
-        {
-          "date": "2026-12-16",
-          "highest_snapshot": 74128
-        },
-        {
-          "date": "2026-12-17",
-          "highest_snapshot": 96416
-        },
-        {
-          "date": "2026-12-18",
-          "highest_snapshot": 96201
-        },
-        {
-          "date": "2026-12-19",
-          "highest_snapshot": 112314
-        },
-        {
-          "date": "2026-12-20",
-          "highest_snapshot": 82876
+          "highest_snapshot": 86821
         }
       ]
     },
@@ -950,113 +1056,7 @@
         },
         {
           "date": "2026-12-20",
-          "highest_snapshot": 76303
-        }
-      ]
-    },
-    {
-      "appID": "413150",
-      "name": "Stardew Valley",
-      "daily": [
-        {
-          "date": "2026-11-26",
-          "highest_snapshot": 38263
-        },
-        {
-          "date": "2026-11-27",
-          "highest_snapshot": 40979
-        },
-        {
-          "date": "2026-11-28",
-          "highest_snapshot": 59807
-        },
-        {
-          "date": "2026-11-29",
-          "highest_snapshot": 59478
-        },
-        {
-          "date": "2026-11-30",
-          "highest_snapshot": 38671
-        },
-        {
-          "date": "2026-12-01",
-          "highest_snapshot": 39649
-        },
-        {
-          "date": "2026-12-02",
-          "highest_snapshot": 37104
-        },
-        {
-          "date": "2026-12-03",
-          "highest_snapshot": 43931
-        },
-        {
-          "date": "2026-12-04",
-          "highest_snapshot": 46452
-        },
-        {
-          "date": "2026-12-05",
-          "highest_snapshot": 52813
-        },
-        {
-          "date": "2026-12-06",
-          "highest_snapshot": 73389
-        },
-        {
-          "date": "2026-12-07",
-          "highest_snapshot": 60213
-        },
-        {
-          "date": "2026-12-08",
-          "highest_snapshot": 42540
-        },
-        {
-          "date": "2026-12-09",
-          "highest_snapshot": 40808
-        },
-        {
-          "date": "2026-12-10",
-          "highest_snapshot": 33394
-        },
-        {
-          "date": "2026-12-11",
-          "highest_snapshot": 63271
-        },
-        {
-          "date": "2026-12-12",
-          "highest_snapshot": 48429
-        },
-        {
-          "date": "2026-12-13",
-          "highest_snapshot": 72992
-        },
-        {
-          "date": "2026-12-14",
-          "highest_snapshot": 35843
-        },
-        {
-          "date": "2026-12-15",
-          "highest_snapshot": 39047
-        },
-        {
-          "date": "2026-12-16",
-          "highest_snapshot": 33653
-        },
-        {
-          "date": "2026-12-17",
-          "highest_snapshot": 60350
-        },
-        {
-          "date": "2026-12-18",
-          "highest_snapshot": 73427
-        },
-        {
-          "date": "2026-12-19",
-          "highest_snapshot": 97739
-        },
-        {
-          "date": "2026-12-20",
-          "highest_snapshot": 70885
+          "highest_snapshot": 84218
         }
       ]
     }
