@@ -1,602 +1,602 @@
 {
-  "updated_utc": "2026-12-31T02:39:31Z",
+  "updated_utc": "2026-12-31T10:49:13Z",
   "games": [
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "730",
       "name": "Counter-Strike 2",
-      "players": 582007
+      "players": 797556
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "570",
       "name": "Dota 2",
-      "players": 404515
+      "players": 496753
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "578080",
       "name": "PUBG: BATTLEGROUNDS",
-      "players": 164160
+      "players": 349144
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "440",
       "name": "Team Fortress 2",
-      "players": 97436
+      "players": 98963
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "359550",
-      "name": "Tom Clancy's Rainbow Six\u00ae Siege X",
-      "players": 95590
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "2767030",
-      "name": "Marvel Rivals",
-      "players": 88840
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "1938090",
-      "name": "Call of Duty\u00ae",
-      "players": 77410
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "1172470",
-      "name": "Apex Legends\u2122",
-      "players": 65111
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "431960",
       "name": "Wallpaper Engine",
-      "players": 65024
+      "players": 94513
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "252490",
-      "name": "Rust",
-      "players": 62151
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "1172470",
+      "name": "Apex Legends\u2122",
+      "players": 84651
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "230410",
-      "name": "Warframe",
-      "players": 57036
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "438100",
-      "name": "VRChat",
-      "players": 56026
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "413150",
-      "name": "Stardew Valley",
-      "players": 49633
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "236390",
       "name": "War Thunder",
-      "players": 48984
+      "players": 73578
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "1086940",
-      "name": "Baldur's Gate 3",
-      "players": 48250
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "252490",
+      "name": "Rust",
+      "players": 70892
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "381210",
-      "name": "Dead by Daylight",
-      "players": 43681
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "413150",
+      "name": "Stardew Valley",
+      "players": 54415
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "1091500",
-      "name": "Cyberpunk 2077",
-      "players": 43245
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "230410",
+      "name": "Warframe",
+      "players": 53412
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "1623730",
-      "name": "Palworld",
-      "players": 41281
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "322170",
-      "name": "Geometry Dash",
-      "players": 39409
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "108600",
-      "name": "Project Zomboid",
-      "players": 39279
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "1174180",
-      "name": "Red Dead Redemption 2",
-      "players": 37596
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "550",
-      "name": "Left 4 Dead 2",
-      "players": 36480
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "553850",
-      "name": "HELLDIVERS\u2122 2",
-      "players": 33751
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "1245620",
-      "name": "ELDEN RING",
-      "players": 33169
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "105600",
-      "name": "Terraria",
-      "players": 30767
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "221100",
-      "name": "DayZ",
-      "players": 29885
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "489830",
-      "name": "The Elder Scrolls V: Skyrim Special Edition",
-      "players": 28646
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "271590",
       "name": "Grand Theft Auto V Legacy",
-      "players": 27749
+      "players": 49861
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "289070",
-      "name": "Sid Meier\u2019s Civilization\u00ae VI",
-      "players": 26745
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "1938090",
+      "name": "Call of Duty\u00ae",
+      "players": 49719
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "892970",
-      "name": "Valheim",
-      "players": 26315
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "438100",
+      "name": "VRChat",
+      "players": 46119
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "250900",
-      "name": "The Binding of Isaac: Rebirth",
-      "players": 26260
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "1623730",
+      "name": "Palworld",
+      "players": 43637
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "394360",
-      "name": "Hearts of Iron IV",
-      "players": 25111
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "4000",
-      "name": "Garry's Mod",
-      "players": 24442
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "252950",
-      "name": "Rocket League\u00ae",
-      "players": 22816
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "261550",
-      "name": "Mount & Blade II: Bannerlord",
-      "players": 21850
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "2246340",
-      "name": "Monster Hunter Wilds",
-      "players": 21673
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "990080",
-      "name": "Hogwarts Legacy",
-      "players": 19785
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "1085660",
-      "name": "Destiny 2",
-      "players": 19411
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "251570",
-      "name": "7 Days to Die",
-      "players": 19225
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "284160",
-      "name": "BeamNG.drive",
-      "players": 18122
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "526870",
-      "name": "Satisfactory",
-      "players": 17371
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "227300",
-      "name": "Euro Truck Simulator 2",
-      "players": 16414
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "1203220",
       "name": "NARAKA: BLADEPOINT",
-      "players": 16194
+      "players": 41639
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "1091500",
+      "name": "Cyberpunk 2077",
+      "players": 39913
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "1174180",
+      "name": "Red Dead Redemption 2",
+      "players": 38625
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "359550",
+      "name": "Tom Clancy's Rainbow Six\u00ae Siege X",
+      "players": 36006
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "394360",
+      "name": "Hearts of Iron IV",
+      "players": 35414
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "2767030",
+      "name": "Marvel Rivals",
+      "players": 34585
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "322170",
+      "name": "Geometry Dash",
+      "players": 32940
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "261550",
+      "name": "Mount & Blade II: Bannerlord",
+      "players": 32320
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "381210",
+      "name": "Dead by Daylight",
+      "players": 32272
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "227300",
+      "name": "Euro Truck Simulator 2",
+      "players": 31752
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "105600",
+      "name": "Terraria",
+      "players": 31375
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "108600",
+      "name": "Project Zomboid",
+      "players": 31143
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "1086940",
+      "name": "Baldur's Gate 3",
+      "players": 30123
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "1245620",
+      "name": "ELDEN RING",
+      "players": 29970
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "289070",
+      "name": "Sid Meier\u2019s Civilization\u00ae VI",
+      "players": 29751
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "250900",
+      "name": "The Binding of Isaac: Rebirth",
+      "players": 29058
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "322330",
       "name": "Don't Starve Together",
-      "players": 15761
+      "players": 28733
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "304930",
-      "name": "Unturned",
-      "players": 15304
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "221100",
+      "name": "DayZ",
+      "players": 28355
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "427520",
-      "name": "Factorio",
-      "players": 14059
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "550",
+      "name": "Left 4 Dead 2",
+      "players": 25268
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "367520",
-      "name": "Hollow Knight",
-      "players": 13617
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "4000",
+      "name": "Garry's Mod",
+      "players": 23153
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "377160",
-      "name": "Fallout 4",
-      "players": 13576
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "553850",
+      "name": "HELLDIVERS\u2122 2",
+      "players": 21891
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "2246340",
+      "name": "Monster Hunter Wilds",
+      "players": 21650
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "284160",
+      "name": "BeamNG.drive",
+      "players": 21031
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "489830",
+      "name": "The Elder Scrolls V: Skyrim Special Edition",
+      "players": 19668
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "251570",
+      "name": "7 Days to Die",
+      "players": 17067
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "292030",
       "name": "The Witcher 3: Wild Hunt",
-      "players": 13456
+      "players": 16940
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "346110",
-      "name": "ARK: Survival Evolved",
-      "players": 13173
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "990080",
+      "name": "Hogwarts Legacy",
+      "players": 16201
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "1326470",
-      "name": "Sons Of The Forest",
-      "players": 13082
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "291550",
-      "name": "Brawlhalla",
-      "players": 11206
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "739630",
-      "name": "Phasmophobia",
-      "players": 11118
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "960090",
-      "name": "Bloons TD 6",
-      "players": 10652
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "1144200",
-      "name": "Ready or Not",
-      "players": 10061
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "582010",
-      "name": "Monster Hunter: World",
-      "players": 9912
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "594650",
-      "name": "Hunt: Showdown 1896",
-      "players": 9698
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "218620",
-      "name": "PAYDAY 2",
-      "players": 9540
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "632360",
-      "name": "Risk of Rain 2",
-      "players": 8309
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "275850",
-      "name": "No Man's Sky",
-      "players": 8041
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "648800",
-      "name": "Raft",
-      "players": 7846
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "548430",
-      "name": "Deep Rock Galactic",
-      "players": 7729
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "311210",
-      "name": "Call of Duty\u00ae: Black Ops III",
-      "players": 7555
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "242760",
-      "name": "The Forest",
-      "players": 7284
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "10",
-      "name": "Counter-Strike",
-      "players": 7014
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "945360",
-      "name": "Among Us",
-      "players": 6943
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "1172620",
-      "name": "Sea of Thieves: 2025 Edition",
-      "players": 6793
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "1426210",
       "name": "It Takes Two",
-      "players": 6460
+      "players": 15681
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "976730",
-      "name": "Halo: The Master Chief Collection",
-      "players": 6269
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "346110",
+      "name": "ARK: Survival Evolved",
+      "players": 15673
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "892970",
+      "name": "Valheim",
+      "players": 15458
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "304930",
+      "name": "Unturned",
+      "players": 15352
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "526870",
+      "name": "Satisfactory",
+      "players": 15125
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "367520",
+      "name": "Hollow Knight",
+      "players": 14544
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "427520",
+      "name": "Factorio",
+      "players": 13214
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "582010",
+      "name": "Monster Hunter: World",
+      "players": 12859
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "1326470",
+      "name": "Sons Of The Forest",
+      "players": 12567
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "594650",
+      "name": "Hunt: Showdown 1896",
+      "players": 12149
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "2358720",
       "name": "Black Myth: Wukong",
-      "players": 6239
+      "players": 12062
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "255710",
-      "name": "Cities: Skylines",
-      "players": 5737
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "377160",
+      "name": "Fallout 4",
+      "players": 9779
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "239140",
-      "name": "Dying Light",
-      "players": 5432
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "252950",
+      "name": "Rocket League\u00ae",
+      "players": 9261
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "107410",
-      "name": "Arma 3",
-      "players": 4968
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "1144200",
+      "name": "Ready or Not",
+      "players": 9223
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "1966720",
-      "name": "Lethal Company",
-      "players": 4878
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "1085660",
+      "name": "Destiny 2",
+      "players": 9111
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "22380",
-      "name": "Fallout: New Vegas",
-      "players": 4725
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "1794680",
-      "name": "Vampire Survivors",
-      "players": 4594
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "1145360",
-      "name": "Hades",
-      "players": 4270
-    },
-    {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "1551360",
       "name": "Forza Horizon 5",
-      "players": 4195
+      "players": 9096
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "238960",
-      "name": "Path of Exile",
-      "players": 4161
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "648800",
+      "name": "Raft",
+      "players": 9032
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "814380",
-      "name": "Sekiro\u2122: Shadows Die Twice - GOTY Edition",
-      "players": 3957
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "10",
+      "name": "Counter-Strike",
+      "players": 8934
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "374320",
-      "name": "DARK SOULS\u2122 III",
-      "players": 3916
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "218620",
+      "name": "PAYDAY 2",
+      "players": 8489
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "264710",
-      "name": "Subnautica",
-      "players": 3375
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "960090",
+      "name": "Bloons TD 6",
+      "players": 6929
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "1118200",
-      "name": "People Playground",
-      "players": 2980
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "239140",
+      "name": "Dying Light",
+      "players": 6771
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "49520",
-      "name": "Borderlands 2",
-      "players": 2871
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "255710",
+      "name": "Cities: Skylines",
+      "players": 6546
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "548430",
+      "name": "Deep Rock Galactic",
+      "players": 6461
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "275850",
+      "name": "No Man's Sky",
+      "players": 6267
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "1238810",
       "name": "Battlefield\u2122 V",
-      "players": 2440
+      "players": 5668
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "620",
-      "name": "Portal 2",
-      "players": 2278
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "814380",
+      "name": "Sekiro\u2122: Shadows Die Twice - GOTY Edition",
+      "players": 5649
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "1237970",
-      "name": "Titanfall\u00ae 2",
-      "players": 1771
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "242760",
+      "name": "The Forest",
+      "players": 5587
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "220",
-      "name": "Half-Life 2",
-      "players": 1730
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "291550",
+      "name": "Brawlhalla",
+      "players": 5401
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "739630",
+      "name": "Phasmophobia",
+      "players": 5036
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "1145360",
+      "name": "Hades",
+      "players": 4672
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "107410",
+      "name": "Arma 3",
+      "players": 4527
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "238960",
+      "name": "Path of Exile",
+      "players": 4515
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "632360",
+      "name": "Risk of Rain 2",
+      "players": 4087
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "374320",
+      "name": "DARK SOULS\u2122 III",
+      "players": 3673
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "264710",
+      "name": "Subnautica",
+      "players": 3651
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "1172620",
+      "name": "Sea of Thieves: 2025 Edition",
+      "players": 3638
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "1794680",
+      "name": "Vampire Survivors",
+      "players": 3557
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "1118200",
+      "name": "People Playground",
+      "players": 3455
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "1468810",
       "name": "\u9b3c\u8c37\u516b\u8352 Tale of Immortal",
-      "players": 1677
+      "players": 3427
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "391540",
-      "name": "Undertale",
-      "players": 1651
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "945360",
+      "name": "Among Us",
+      "players": 2970
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "311210",
+      "name": "Call of Duty\u00ae: Black Ops III",
+      "players": 2500
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "203160",
       "name": "Tomb Raider Game of the Year",
-      "players": 1598
+      "players": 2437
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "72850",
-      "name": "The Elder Scrolls V: Skyrim",
-      "players": 985
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "620",
+      "name": "Portal 2",
+      "players": 2261
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
-      "appID": "444090",
-      "name": "Paladins\u00ae",
-      "players": 830
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "22380",
+      "name": "Fallout: New Vegas",
+      "players": 2136
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "220",
+      "name": "Half-Life 2",
+      "players": 2102
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "1237970",
+      "name": "Titanfall\u00ae 2",
+      "players": 1987
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "976730",
+      "name": "Halo: The Master Chief Collection",
+      "players": 1897
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "1966720",
+      "name": "Lethal Company",
+      "players": 1674
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "49520",
+      "name": "Borderlands 2",
+      "players": 1575
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "391540",
+      "name": "Undertale",
+      "players": 1512
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "1517290",
       "name": "Battlefield\u2122 2042",
-      "players": 630
+      "players": 930
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "72850",
+      "name": "The Elder Scrolls V: Skyrim",
+      "players": 924
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
+      "appID": "444090",
+      "name": "Paladins\u00ae",
+      "players": 448
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "1097150",
       "name": "Fall Guys",
-      "players": 451
+      "players": 261
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "1063730",
       "name": "New World: Aeternum",
-      "players": 298
+      "players": 212
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "488824",
       "name": "Tom Clancy's Rainbow Six\u00ae Siege X",
       "players": 0
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "488823",
       "name": "Tom Clancy's Rainbow Six\u00ae Siege X",
       "players": 0
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "488822",
       "name": "Tom Clancy's Rainbow Six\u00ae Siege X",
       "players": 0
     },
     {
-      "timestamp_utc": "2026-12-31T02:39:31Z",
+      "timestamp_utc": "2026-12-31T10:49:13Z",
       "appID": "488821",
       "name": "Tom Clancy's Rainbow Six\u00ae Siege X",
       "players": 0
